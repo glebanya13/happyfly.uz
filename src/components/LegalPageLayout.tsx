@@ -181,7 +181,7 @@ export default function LegalPageLayout({ doc }: LegalPageLayoutProps) {
                     <span>
                       <strong className="text-[#07152B]">Служба поддержки:</strong>{" "}
                       <a
-                        href="tel:+998901234567"
+                        href="tel:+998908852626"
                         className="text-[#007AFF] hover:underline font-medium"
                       >
                         {COMPANY_REQUISITES.supportPhone}

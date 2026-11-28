@@ -69,7 +69,7 @@ export default function Footer() {
             <div className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-[#D4A045] flex-shrink-0" />
               <a
-                href="tel:+998901234567"
+                href="tel:+998908852626"
                 className="hover:text-white font-medium tracking-wide transition-colors"
               >
                 {COMPANY_REQUISITES.supportPhone} (служба поддержки)

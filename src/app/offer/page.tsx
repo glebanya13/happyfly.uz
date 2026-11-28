@@ -5,7 +5,7 @@ import { LEGAL_DOCUMENTS } from "@/data/legalDocs";
 export const metadata: Metadata = {
   title: "Публичная оферта | Happy Fly Travel & Logistics",
   description:
-    "Договор публичной оферты на оказание туристических, круизных, визовых и трансферных услуг ООО «HAPPY FLY TRAVEL & LOGISTICS».",
+    "Договор публичной оферты на оказание туристических, круизных, визовых и трансферных услуг ООО «BY HAPPY FLY TRAVEL».",
 };
 
 export default function OfferPage() {

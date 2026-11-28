@@ -115,7 +115,7 @@ export default function Header({
 
             {/* WhatsApp CTA Button (matches Photo 3 gold luxury style) */}
             <a
-              href="https://wa.me/998901234567"
+              href="https://wa.me/998908852626"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#F5D48B] via-[#E2B768] to-[#D4A045] hover:from-[#FAE0A5] hover:to-[#DFB35F] text-[#07152B] font-semibold text-xs md:text-sm px-4 py-2.5 rounded-full shadow-lg shadow-[#D4A045]/20 transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
@@ -128,7 +128,7 @@ export default function Header({
           {/* Mobile hamburger menu button */}
           <div className="flex items-center sm:hidden space-x-2">
             <a
-              href="https://wa.me/998901234567"
+              href="https://wa.me/998908852626"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 bg-[#25D366] text-white rounded-full shadow-md"
